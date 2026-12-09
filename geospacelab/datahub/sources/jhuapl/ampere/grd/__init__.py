@@ -192,27 +192,27 @@ class Dataset(datahub.DatasetSourced):
         return done
     
     def download_data(self, dt_fr=None, dt_to=None):
-        raise NotImplementedError(
-            "Automatic download is deprecated since 2026, because the data provider no longer supports it. \n" + \
-            "Please download the daily data files manually from the AMPERE website \n" + \
-            "and put the data files in the data root directory {}. \n".format(self.data_root_dir) + \
-            "The subfolders should be separated by year, e.g., \"2024\". \n" + \
-            "To dock the AMPERE dataset with the previous version, use the keyword argument: \n" + \
-            "    \"datasource_contents=['jhuapl', 'deprecated', 'ampere', 'grd']\"\n" + \
-            "instead of\n" + 
-            "    \"datasource_contents=['jhuapl', 'ampere', 'grd']\"\n"
+        # raise NotImplementedError(
+        #     "Automatic download is deprecated since 2026, because the data provider no longer supports it. \n" + \
+        #     "Please download the daily data files manually from the AMPERE website \n" + \
+        #     "and put the data files in the data root directory {}. \n".format(self.data_root_dir) + \
+        #     "The subfolders should be separated by year, e.g., \"2024\". \n" + \
+        #     "To dock the AMPERE dataset with the previous version, use the keyword argument: \n" + \
+        #     "    \"datasource_contents=['jhuapl', 'deprecated', 'ampere', 'grd']\"\n" + \
+        #     "instead of\n" + 
+        #     "    \"datasource_contents=['jhuapl', 'ampere', 'grd']\"\n"
             
-        )
+        # )
         
-        # if dt_fr is None:
-        #     dt_fr = self.dt_fr
-        # if dt_to is None:
-        #     dt_to = self.dt_to
-        # download_obj = self.downloader(
-        #     dt_fr, dt_to,
-        #     data_product=self.product.lower(),
-        #     data_file_root_dir=self.data_root_dir, force_download=self.force_download, pole=self.pole)
-        # return download_obj.done
+        if dt_fr is None:
+            dt_fr = self.dt_fr
+        if dt_to is None:
+            dt_to = self.dt_to
+        download_obj = self.downloader(
+            dt_fr, dt_to,
+            data_product=self.product.lower(),
+            data_file_root_dir=self.data_root_dir, force_download=self.force_download, pole=self.pole)
+        return download_obj.done
 
     @property
     def database(self):
