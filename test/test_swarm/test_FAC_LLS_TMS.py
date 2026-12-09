@@ -67,8 +67,8 @@ def test_swarm_FAC_TMS_zoom():
     """Test Swarm FAC TMS data product
     
     """
-    dt_fr = datetime.datetime(2016, 3, 14, 20, 21)
-    dt_to = datetime.datetime(2016, 3, 14, 20, 22)
+    dt_fr = datetime.datetime(2025, 1, 2, 20, 9)
+    dt_to = datetime.datetime(2025, 1, 2, 20, 12)
 
     db = dashboards.TSDashboard(
         dt_fr=dt_fr, dt_to=dt_to, figure_config={'figsize': (8, 12)},

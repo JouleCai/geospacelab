@@ -1,0 +1,14 @@
+.idea
+.vscode
+.VSCodeCounter*
+*.pyc
+*.log
+*.DS_Store
+local
+dist
+build
+.eggs
+geospacelab.egg-info
+
+test/test_swarm/figures
+
