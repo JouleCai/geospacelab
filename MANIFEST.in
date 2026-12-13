@@ -5,5 +5,5 @@ recursive-exclude test *
 recursive-exclude local *
 include LICENSE
 include geospacelab/wrapper/geopack/LICENSE
-recursive-include geospacelab/wrapper/geopack *.md *.txt
+recursive-include geospacelab/wrapper/geopack *.md *.txt *.nc *.cdf *.pickle *.pkl
 
