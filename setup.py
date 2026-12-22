@@ -78,7 +78,6 @@ setuptools.setup(
         'Topic :: Scientific/Engineering :: Visualization',
         'Topic :: Scientific/Engineering :: Astronomy',
         'Topic :: Software Development :: Build Tools',
-        'License :: OSI Approved :: BSD License',  # Again, pick a license
         'Programming Language :: Python :: 3.12',
         'Programming Language :: Python :: 3.13',
         'Programming Language :: Python :: 3.14',
