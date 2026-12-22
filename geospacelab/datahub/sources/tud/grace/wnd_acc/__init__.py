@@ -245,7 +245,8 @@ class Dataset(datahub.DatasetSourced):
             file_patterns = [
                 'G' + self.sat_id.upper(),
                 self.product.upper().replace('-', '_'),
-                this_day.strftime('%Y_%m'), 
+                this_day.strftime('%Y'),
+                this_day.strftime('%m_'), 
                 self.product_version + '.txt'
             ]
             # remove empty str

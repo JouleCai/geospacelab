@@ -1,0 +1,3 @@
+<component name="DependencyValidationManager">
+  <scope name="GeospaceLab" pattern="file[geospacelab]:*||file[geospacelab]:*/" />
+</component>
